@@ -1,5 +1,11 @@
 # Experiment-09-REST-API
 
+## Student Details
+
+- **Name:** Gaurav Singh
+- **Roll Number:** 2500320310054
+- **Branch:** ECE-A
+
 ## Aim
 REST API using Express and MongoDB.
 
@@ -18,4 +24,22 @@ node server.js
 | DELETE | /students/:id | none |
 
 ## Result
-_Write in your own words after running the program._
+The REST API connected to MongoDB and successfully performed create, read, update,
+and delete operations on student documents.
+
+```text
+MongoDB connected
+API running on port 3000
+
+POST /students
+Created student CSE201 with age 20
+
+GET /students
+200 OK - returned all student documents
+
+PUT /students/:id
+Updated student CSE201 age from 20 to 21
+
+DELETE /students/:id
+{"message":"Student deleted"}
+```
