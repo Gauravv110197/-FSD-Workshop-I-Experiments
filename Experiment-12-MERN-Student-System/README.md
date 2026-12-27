@@ -1,5 +1,11 @@
 # Experiment-12-MERN-Student-System
 
+## Student Details
+
+- **Name:** Gaurav Singh
+- **Roll Number:** 2500320310054
+- **Branch:** ECE-A
+
 ## Aim
 Student Management System using React, Express, MongoDB, Docker and Render.
 
@@ -32,4 +38,27 @@ For local MongoDB, use host.docker.internal instead of 127.0.0.1 in the URI.
 4. In Atlas, allow Render's outbound IP addresses in the network access list.
 
 ## Result
-_Write in your own words after running the program._
+The backend connected to MongoDB and started on port 5000. The React frontend
+started on port 5173 and its production build completed successfully. The API
+health check returned `{"status":"ok"}`, and the student create/read operations
+worked with roll number `CSE301`.
+
+```text
+MongoDB connected
+API running on port 5000
+
+VITE v6.4.6 ready
+Local: http://127.0.0.1:5173/
+
+GET /health
+{"status":"ok"}
+
+POST /api/students
+rollNo: CSE301
+name: Gaurav Singh
+age: 20
+branch: ECE-A
+
+GET /api/students
+200 OK - returned all student documents
+```
