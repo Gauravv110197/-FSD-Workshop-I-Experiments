@@ -1,5 +1,11 @@
 # Experiment-10-Git-GitHub
 
+## Student Details
+
+- **Name:** Gaurav Singh
+- **Roll Number:** 2500320310054
+- **Branch:** ECE-A
+
 ## Aim
 Push the Express and MongoDB project to GitHub with README, .gitignore and clean structure.
 
@@ -32,4 +38,17 @@ git push -u origin main
 Run `git init` and `git remote add` only once, in the repository root.
 
 ## Result
-_Write in your own words after running the program._
+The repository was connected to GitHub and the local `main` branch was pushed
+successfully. The GitHub remote was verified and the recent commit history
+contained the experiment commits.
+
+```text
+git branch --show-current
+main
+
+git remote -v
+origin  https://github.com/Gauravv110197/-FSD-Workshop-I-Experiments.git
+
+git push origin main
+Everything up-to-date
+```
