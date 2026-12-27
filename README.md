@@ -22,3 +22,7 @@
 | 10 | [Experiment-10-Git-GitHub](./Experiment-10-Git-GitHub/) |
 | 11 | [Experiment-11-Docker](./Experiment-11-Docker/) |
 | 12 | [Experiment-12-MERN-Student-System](./Experiment-12-MERN-Student-System/) |
+
+## Outputs
+
+All experiment outputs are stored in the [output](./output/) folder.
