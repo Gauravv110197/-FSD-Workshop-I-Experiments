@@ -1,5 +1,11 @@
 # Experiment-05-CRUD-Routes
 
+## Student Details
+
+- **Name:** Gaurav Singh
+- **Roll Number:** 2500320310054
+- **Branch:** ECE-A
+
 ## Aim
 GET, POST, PUT and DELETE routes using the http module.
 
@@ -15,4 +21,18 @@ Postman (Body > raw > JSON):
 - DELETE /students/{id}
 
 ## Result
-_Write in your own words after running the program._
+The server started on port 3000 and successfully handled all four CRUD operations.
+
+```text
+GET /students
+[{"id":1,"name":"Aarav","age":20}]
+
+POST /students
+{"id":1798353323882,"name":"Diya","age":21}
+
+PUT /students/1
+{"id":1,"name":"Diya Sharma","age":22}
+
+DELETE /students/<id>
+{"message":"Student deleted"}
+```
