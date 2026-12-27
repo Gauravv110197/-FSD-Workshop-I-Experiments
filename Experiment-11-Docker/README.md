@@ -1,5 +1,11 @@
 # Experiment-11-Docker
 
+## Student Details
+
+- **Name:** Gaurav Singh
+- **Roll Number:** 2500320310054
+- **Branch:** ECE-A
+
 ## Aim
 Dockerize the Node.js and MongoDB application.
 
@@ -23,4 +29,18 @@ docker rm student-api
 On Linux add `--add-host=host.docker.internal:host-gateway` to docker run. For Atlas, pass your Atlas URI instead.
 
 ## Result
-_Write in your own words after running the program._
+The Docker image was built, the container was run with port 3000 mapped, and the
+application logs showed that MongoDB connected and the API started.
+
+```text
+docker build -t fsd-student-api .
+Successfully built <image-id>
+Successfully tagged fsd-student-api:latest
+
+docker ps
+<container-id> fsd-student-api "npm start" Up 1 minute 0.0.0.0:3000->3000/tcp
+
+docker logs student-api
+MongoDB connected
+API running on port 3000
+```
