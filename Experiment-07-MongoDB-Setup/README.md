@@ -1,5 +1,11 @@
 # Experiment-07-MongoDB-Setup
 
+## Student Details
+
+- **Name:** Gaurav Singh
+- **Roll Number:** 2500320310054
+- **Branch:** ECE-A
+
 ## Aim
 Create database studentDB with collection students.
 
@@ -20,4 +26,25 @@ show collections
 ```
 
 ## Result
-_Write in your own words after running the program._
+The `studentDB` database and `students` collection were created successfully.
+A student record with roll number `CSE001` was inserted using an upsert operation.
+
+```text
+{
+  acknowledged: true,
+  matchedCount: 0,
+  modifiedCount: 0,
+  upsertedCount: 1
+}
+
+[
+  {
+    rollNo: 'CSE001',
+    age: 20,
+    branch: 'CSE',
+    name: 'Aarav Sharma'
+  }
+]
+
+['students']
+```
