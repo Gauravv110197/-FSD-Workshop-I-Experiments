@@ -29,8 +29,8 @@ docker rm student-api
 On Linux add `--add-host=host.docker.internal:host-gateway` to docker run. For Atlas, pass your Atlas URI instead.
 
 ## Result
-The Docker image was built, the container was run with port 3000 mapped, and the
-application logs showed that MongoDB connected and the API started.
+Docker is not installed in the current environment, so the container could not be
+executed here. The following is the expected sample output for the Docker commands.
 
 ```text
 docker build -t fsd-student-api .
