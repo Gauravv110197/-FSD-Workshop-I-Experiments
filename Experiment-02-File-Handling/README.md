@@ -1,5 +1,11 @@
 # Experiment-02-File-Handling
 
+## Student Details
+
+- **Name:** Gaurav Singh
+- **Roll Number:** 2500320310054
+- **Branch:** ECE-A
+
 ## Aim
 File and directory CRUD using the fs module.
 
@@ -9,4 +15,19 @@ node file-crud.js
 ```
 
 ## Result
-_Write in your own words after running the program._
+The program created a directory and a text file, read the original content, appended
+new content, listed the directory contents, and deleted both the file and directory.
+
+```text
+File created.
+Original content:
+FSD Workshop-I
+
+Updated content:
+FSD Workshop-I
+Learning Node.js file system module.
+
+Directory contents: [ 'notes.txt' ]
+File deleted.
+Directory deleted.
+```
